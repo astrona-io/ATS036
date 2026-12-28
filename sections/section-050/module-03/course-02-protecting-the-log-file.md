@@ -14,8 +14,6 @@ Metadata events hold user names, group names, source addresses, user agents, obj
 
 The API server creates the file, so the owner and the mode come from the API server process, which runs as `root` in the kubeadm and `kind` layout. Print the owner, the mode and the name:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-050-03)"
 kubectl config current-context

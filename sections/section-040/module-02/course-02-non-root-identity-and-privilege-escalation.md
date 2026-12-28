@@ -16,8 +16,6 @@ The check needs a number. If the image names its user with a name such as `app`,
 
 The BusyBox image runs as root. Save this as `root-refused.yaml`:
 
-<!-- astrona:playground:renew -->
-
 ```yaml
 apiVersion: v1
 kind: Pod

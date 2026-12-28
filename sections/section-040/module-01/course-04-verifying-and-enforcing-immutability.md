@@ -10,8 +10,6 @@ Setting `readOnlyRootFilesystem` in one Pod protects one Pod. A cluster has many
 
 The stored Pod object holds the answer, so `kubectl` can list it for every Pod. A field that is not set shows as `<none>`, which means the root filesystem is writable.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-040-01)"
 kubectl config current-context

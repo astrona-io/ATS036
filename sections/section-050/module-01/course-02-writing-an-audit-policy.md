@@ -56,8 +56,6 @@ The diagram shows the evaluation order. The first matching rule ends the search.
 
 Read the policy of the playground from the control plane node:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-050-01)"
 kubectl config current-context
@@ -83,7 +81,11 @@ counts = Counter()
 for line in sys.stdin:
     event = json.loads(line)
     reference = event.get("objectRef", {})
-    key = (reference.get("resource", "-"), reference.get("subresource", "-"), event["verb"])
+    key = (
+        reference.get("resource", "-"),
+        reference.get("subresource", "-"),
+        event["verb"],
+    )
     counts[key] += 1
 
 for (resource, subresource, verb), total in sorted(counts.items()):

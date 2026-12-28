@@ -10,8 +10,6 @@ A rule is only a claim until a real request proves it. This part runs a command 
 
 The `kubectl exec` command sends a request to the API server. The API server authenticates the user, authorizes the request and then forwards the connection to the kubelet on the node that runs the Pod. The audit system sees the request at the API server, before the connection is forwarded. Run a short command in the `shuttle` Pod:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-050-02)"
 kubectl config current-context

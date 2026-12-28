@@ -37,8 +37,6 @@ An important detail: the `restricted` standard does not require `readOnlyRootFil
 
 Create a namespace that enforces `restricted`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-040-01)"
 kubectl config current-context

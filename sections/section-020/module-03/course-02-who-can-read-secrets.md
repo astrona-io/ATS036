@@ -16,8 +16,6 @@ In the playground, the Role `secret-reader` allows the verbs `get` and `list` on
 
 Reading the YAML tells you what was written. Asking the API server tells you what is enforced. The command `kubectl auth can-i` asks the server whether an action is allowed, and `--as` sends the question for another identity:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-020-03)"
 kubectl auth can-i get secrets -n starfleet --as=system:serviceaccount:starfleet:reporter

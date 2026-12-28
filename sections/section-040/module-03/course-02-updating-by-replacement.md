@@ -16,8 +16,6 @@ Not every field starts a rollout. A change to the template, such as an environme
 
 Select the playground cluster and write a file into one of the running `probe` Pods:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-040-03)"
 kubectl -n starfleet exec deploy/probe -- touch /tmp/manual-change

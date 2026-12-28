@@ -18,8 +18,6 @@ The field `imagePullPolicy` decides when the kubelet pulls. With `Always`, the k
 
 The Pod template says what was requested. The Pod status says what the runtime started. In the Pod status, `imageID` holds the digest of the image that the container uses. Print both for the `probe` Pods:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-040-03)"
 kubectl -n starfleet get pods -l app=probe -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.spec.containers[0].image}{"\t"}{.status.containerStatuses[0].imageID}{"\n"}{end}'

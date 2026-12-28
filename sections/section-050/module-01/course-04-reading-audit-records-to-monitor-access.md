@@ -10,8 +10,6 @@ An audit log is only useful when you can ask it questions. For access monitoring
 
 A successful read and a denied read leave different records. The first uses the cluster administrator identity from your kubeconfig. The second uses impersonation, which is the `--as` option of `kubectl`. It sends the request as the default ServiceAccount of the `outpost` namespace, which has no permissions.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-050-01)"
 kubectl config current-context

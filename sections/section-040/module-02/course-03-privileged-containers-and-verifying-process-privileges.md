@@ -26,8 +26,6 @@ Other fields add rights without the word privileged. These Pod settings also wea
 
 The stored Pod objects answer the question. Use `jsonpath` to print the container name and the fields that matter. A field that is not set prints as an empty value.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-040-02)"
 kubectl get pods -A -o custom-columns='NAMESPACE:.metadata.namespace,POD:.metadata.name,PRIVILEGED:.spec.containers[*].securityContext.privileged,ESCALATION:.spec.containers[*].securityContext.allowPrivilegeEscalation,ADDED:.spec.containers[*].securityContext.capabilities.add'

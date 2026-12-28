@@ -40,8 +40,6 @@ The diagram shows one common order of phases. A real incident can skip or repeat
 
 After the first foothold, an attacker with a ServiceAccount token asks the API what that identity may do. You can run the same question with `kubectl auth can-i`, which asks the API server whether an action is allowed. The `--as` option makes the request on behalf of another identity. Select the playground cluster first:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-030-01)"
 kubectl config current-context

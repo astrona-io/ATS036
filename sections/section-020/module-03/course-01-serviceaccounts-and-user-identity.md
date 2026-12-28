@@ -14,8 +14,6 @@ A ServiceAccount is the other kind. It is an API object in a namespace that give
 
 List the ServiceAccounts of the namespace:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-020-03)"
 kubectl -n starfleet get serviceaccounts

@@ -30,8 +30,6 @@ For a very fast attack, you may isolate before you preserve. That choice is acce
 
 Select the cluster and save what the Pod object and its log hold:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-030-01)"
 kubectl -n starfleet get pod threat-client -o yaml > threat-client-evidence.yaml

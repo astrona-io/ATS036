@@ -16,8 +16,6 @@ A `hostPath` volume mounts a file or directory from the node into the container.
 
 Read both settings of `suspect-pod`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-020-02)"
 kubectl -n starfleet get pod suspect-pod -o jsonpath='{.spec.containers[0].securityContext.privileged}{"\n"}'

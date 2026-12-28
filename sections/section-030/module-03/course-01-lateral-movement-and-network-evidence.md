@@ -16,8 +16,6 @@ Other sources help when they exist. The audit log shows requests to the Kubernet
 
 Select the playground cluster and print the last lines of the log of both `probe` Pods:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-030-03)"
 kubectl -n starfleet logs -l app=probe --prefix --tail=10

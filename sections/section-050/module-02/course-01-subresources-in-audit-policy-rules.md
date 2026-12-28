@@ -27,8 +27,6 @@ An audit rule selects requests with the field `resources`. Each entry has an API
 
 Rules can name a subresource in three ways. Write the full name, such as `pods/exec`. Write `pods/*` to match every subresource of Pods. Or write `*/exec` to match the `exec` subresource of any resource. The playground policy uses full names. You read it from the control plane node. Start by selecting the playground, then print the policy:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-050-02)"
 kubectl config current-context

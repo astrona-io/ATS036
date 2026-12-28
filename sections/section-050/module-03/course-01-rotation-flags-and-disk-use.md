@@ -22,8 +22,6 @@ A rotated file gets a timestamp in its name, for example `audit-2026-11-03T10-00
 
 The API server runs as a static Pod. The kubelet starts it from `/etc/kubernetes/manifests/kube-apiserver.yaml` on the control plane node. Select the playground and print every audit flag in that file:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-050-03)"
 kubectl config current-context

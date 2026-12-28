@@ -33,8 +33,6 @@ A ServiceAccount token that is projected into a Pod is bound to that Pod. The AP
 
 The playground audit log is on the control plane node. Select the cluster and save a small program that prints identity fields for all events of one user:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-030-01)"
 node_name="astro-ats-036-playground-030-01-control-plane"

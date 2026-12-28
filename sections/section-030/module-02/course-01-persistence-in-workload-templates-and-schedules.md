@@ -24,8 +24,6 @@ Most of these exist as API objects, so a search of the API finds them. A static 
 
 Every Pod that a controller creates carries `ownerReferences` in its metadata. The field names the object that created it. Select the playground cluster and find the owner of the `cache-sync` Pod:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-030-02)"
 kubectl config current-context

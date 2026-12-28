@@ -40,8 +40,6 @@ The diagram shows the two filesystem areas of the Pod and which one accepts writ
 
 Select the playground cluster and check that the `shuttle` Pod uses the BusyBox image that the new Pod will use:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-040-01)"
 kubectl config current-context

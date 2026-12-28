@@ -12,8 +12,6 @@ The webhook backend reads a kubeconfig file. A kubeconfig file names a server ad
 
 The lab VM for this lesson runs a one-node kubeadm cluster. The kube-apiserver sends audit events to `audit-collector.service`, an HTTPS receiver on `127.0.0.1:8443` that runs as a systemd service on the VM, outside the kube-apiserver Pod. The receiver accepts only the bearer token `training-audit-token` and writes each event it accepts to `/var/log/audit-collector/events.jsonl`. Open a shell on the VM with `astrona ssh astro-ats-036-lab-050-03-02` when the lab starts.
 
-<!-- astrona:playground:renew -->
-
 Look at the two files and the receiver:
 
 ```sh

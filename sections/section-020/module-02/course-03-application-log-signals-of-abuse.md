@@ -10,8 +10,6 @@ An application knows things that the cluster does not: which user failed to log 
 
 The `login-service` Pod prints one line for every login attempt. The format is `login failed user=admin` or `login ok user=ops`. This command counts the failures:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-020-02)"
 kubectl -n starfleet logs login-service | grep -c "login failed"
