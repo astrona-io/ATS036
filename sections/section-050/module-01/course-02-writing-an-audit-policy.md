@@ -81,11 +81,7 @@ counts = Counter()
 for line in sys.stdin:
     event = json.loads(line)
     reference = event.get("objectRef", {})
-    key = (
-        reference.get("resource", "-"),
-        reference.get("subresource", "-"),
-        event["verb"],
-    )
+    key = (reference.get("resource", "-"), reference.get("subresource", "-"), event["verb"])
     counts[key] += 1
 
 for (resource, subresource, verb), total in sorted(counts.items()):
