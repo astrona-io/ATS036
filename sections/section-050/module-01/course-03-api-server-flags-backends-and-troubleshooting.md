@@ -26,8 +26,6 @@ Because the API server runs in a container, the policy file and the log director
 
 Select the playground cluster and read the audit flags from the manifest of the API server:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-050-01)"
 kubectl config current-context

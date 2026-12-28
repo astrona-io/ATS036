@@ -49,8 +49,6 @@ for line in sys.stdin:
 
 Run it against the audit log:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-010-03)"
 node_name="astro-ats-036-playground-010-03-control-plane"

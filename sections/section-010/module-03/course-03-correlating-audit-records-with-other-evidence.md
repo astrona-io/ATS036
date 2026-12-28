@@ -14,8 +14,6 @@ The first is the **time**. Every audit event has `requestReceivedTimestamp` and 
 
 The second is the **Pod**. The audit record has the Pod name in `objectRef.name`. Find where it runs:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-010-03)"
 kubectl -n starfleet get pods -l app=probe -o wide

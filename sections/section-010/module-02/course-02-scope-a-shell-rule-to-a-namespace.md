@@ -60,8 +60,6 @@ data:
 
 Apply it:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-010-02)"
 kubectl apply -f configmap-shell-rule.yaml

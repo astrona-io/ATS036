@@ -10,8 +10,6 @@ By default, Kubernetes does not log the network connections between Pods. If one
 
 Two client Pods exist: `shuttle` in the `starfleet` namespace and `drifter` in the `outpost` namespace. Both are BusyBox containers with `wget`. First select the playground cluster and send a request from `shuttle` to the `probe` Service:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-020-01)"
 kubectl -n starfleet exec shuttle -- wget -qO- -T 3 http://probe.starfleet.svc

@@ -14,8 +14,6 @@ Every event names the object it is about (`involvedObject`), a short `reason`, a
 
 Select the playground cluster and read the events of `suspect-pod`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-020-02)"
 kubectl -n starfleet get events --field-selector involvedObject.name=suspect-pod --sort-by=.lastTimestamp

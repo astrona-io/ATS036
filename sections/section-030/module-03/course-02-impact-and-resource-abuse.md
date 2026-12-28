@@ -23,8 +23,6 @@ A cluster rarely gives one clear signal. You combine small signals and decide wh
 
 A container without resource limits can take all CPU and memory of its node. List the requests and limits of every container:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-030-03)"
 kubectl get pods -A -o custom-columns=NAMESPACE:.metadata.namespace,NAME:.metadata.name,CPU_LIMIT:.spec.containers[*].resources.limits.cpu,MEMORY_LIMIT:.spec.containers[*].resources.limits.memory

@@ -31,8 +31,6 @@ Some capabilities are not in the default list because they are far more dangerou
 
 Select the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-040-02)"
 kubectl config current-context

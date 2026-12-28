@@ -12,8 +12,6 @@ Falco 0.45 loads its container plugin by default. For each event from a containe
 
 The lab VM for this lesson runs a one-node kubeadm cluster and Falco 0.45.2 as `falco-modern-bpf.service`. The namespaces `starfleet-036-010-02-03` and `outpost-036-010-02-03` each run a Pod named `reporter`. Open a shell on it with `astrona ssh astro-ats-036-lab-010-02-03` when the lab starts.
 
-<!-- astrona:playground:renew -->
-
 Print the UID of the monitored Pod and the current custom rule:
 
 ```sh

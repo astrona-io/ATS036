@@ -33,8 +33,6 @@ The diagram shows that macros and lists feed the condition, and only an event fo
 
 Write the values of a rule from what the workload really runs. Select the playground cluster first.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-010-02)"
 kubectl config current-context

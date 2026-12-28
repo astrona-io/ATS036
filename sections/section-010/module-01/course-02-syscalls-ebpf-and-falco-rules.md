@@ -12,8 +12,6 @@ A system call (syscall) is a request from a process to the kernel: open a file, 
 
 Check this in the playground. The first command asks a `probe` container for the kernel release, and the second asks the worker node container:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-010-01)"
 worker_name="astro-ats-036-playground-010-01-worker"

@@ -36,8 +36,6 @@ The diagram shows five components that each produce their own kind of evidence, 
 
 Start with the sources that Kubernetes keeps. Run these commands from your host shell. The first line selects the playground cluster, and the second prints its name, which should be `kind-astro-ats-036-playground-020-01`.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-020-01)"
 kubectl config current-context

@@ -24,8 +24,6 @@ Times are the weakest key. Audit events carry `requestReceivedTimestamp` and `st
 
 The audit log lists events in the order in which the API server wrote them, which is close to, but not exactly, the order of the requests. Print the events of the `starfleet` namespace sorted by time. Select the cluster first:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-030-01)"
 node_name="astro-ats-036-playground-030-01-control-plane"

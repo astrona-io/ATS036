@@ -69,8 +69,6 @@ The ServiceAccount username has the form `system:serviceaccount:<namespace>:<nam
 
 Select the playground cluster and trigger a read of the disposable Secret:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-050-01)"
 kubectl config current-context

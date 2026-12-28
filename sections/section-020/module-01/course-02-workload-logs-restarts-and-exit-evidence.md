@@ -14,8 +14,6 @@ The kubelet waits longer between restarts each time, up to five minutes. A Pod i
 
 Run the commands from your host shell, after you select the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-020-01)"
 kubectl -n starfleet get pod crash-report

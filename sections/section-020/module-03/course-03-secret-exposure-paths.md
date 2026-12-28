@@ -10,8 +10,6 @@ A Secret that no account can read through the API can still be exposed in other 
 
 A Secret stores its values in base64. Base64 is an encoding, not encryption, and anyone can reverse it. Read the value of `db-credentials` and decode it:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-020-03)"
 kubectl -n starfleet get secret db-credentials -o jsonpath='{.data.password}{"\n"}'

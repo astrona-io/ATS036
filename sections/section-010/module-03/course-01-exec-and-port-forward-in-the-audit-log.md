@@ -12,8 +12,6 @@ The API server exposes a Pod at `pods`, and it exposes actions on that Pod as su
 
 The audit policy is the list of rules that tells the API server what to record. Read the policy of the playground:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-010-03)"
 node_name="astro-ats-036-playground-010-03-control-plane"

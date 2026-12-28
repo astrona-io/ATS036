@@ -47,8 +47,6 @@ Falco also supports `exceptions` in a rule. An exception lists fields and values
 
 Some evidence exists only while the container runs: the process list, open connections and files in a temporary directory. When you delete the Pod, that state is gone. Capture the cheap and stable evidence first. Run these commands from your host shell:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-010-01)"
 kubectl -n starfleet get pod shuttle -o yaml > shuttle-evidence.yaml

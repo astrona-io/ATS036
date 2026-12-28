@@ -56,8 +56,6 @@ The diagram shows the evaluation order. The first matching rule ends the search.
 
 Read the policy of the playground from the control plane node:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-050-01)"
 kubectl config current-context

@@ -26,8 +26,6 @@ An audit event tells you about the API request. It does not tell you what the pr
 
 The audit policy tells the API server which requests to record and how much detail to keep. The playground policy is a JSON file on the control plane node. Read it:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-010-01)"
 node_name="astro-ats-036-playground-010-01-control-plane"

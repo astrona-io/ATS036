@@ -24,8 +24,6 @@ A baseline learned only by watching the workload can be wrong. If the workload i
 
 The Pod specification already states part of the baseline. The Deployment declares the command, the port and the ServiceAccount. Run these commands from your host shell. The first line selects the playground cluster, and the second line should print `kind-astro-ats-036-playground-010-01`.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-010-01)"
 kubectl config current-context

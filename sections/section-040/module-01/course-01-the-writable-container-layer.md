@@ -16,8 +16,6 @@ The writable layer is a risk for two reasons. An attacker with code execution ca
 
 Select the playground cluster and pick one `probe` Pod. The second line prints the Pod name:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-040-01)"
 probe_pod="$(kubectl -n starfleet get pods -l app=probe -o jsonpath='{.items[0].metadata.name}')"

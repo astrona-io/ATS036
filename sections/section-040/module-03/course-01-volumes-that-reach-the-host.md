@@ -18,8 +18,6 @@ The `baseline` and `restricted` Pod Security Standards both forbid `hostPath` vo
 
 Select the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-040-03)"
 kubectl config current-context

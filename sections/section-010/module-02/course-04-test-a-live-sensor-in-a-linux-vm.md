@@ -45,8 +45,6 @@ This exception remains inside the account scope established by the rule. Excludi
 
 ## Validate, reload and observe
 
-<!-- astrona:playground:renew -->
-
 `falco -V` checks the rule file before you restart the service:
 
 ```sh

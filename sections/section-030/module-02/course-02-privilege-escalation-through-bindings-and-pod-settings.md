@@ -10,8 +10,6 @@ Persistent code is only dangerous in proportion to its authority. Authority in K
 
 A ServiceAccount has no permissions by itself. A RoleBinding connects it to a Role or ClusterRole, and the rules of that role then apply inside the namespace of the binding. List the bindings of the namespace with their subjects:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-036-playground-030-02)"
 kubectl -n starfleet get rolebindings -o wide
